@@ -11,7 +11,7 @@ Welcome to the (now maintained!) fork of **Advanced Achievements**, a Minecraft 
 * **Database choice** – SQLite (default), H2, MySQL or PostgreSQL.
 * **YAML configuration & live reload** – tweak categories, wording and rewards without restarts.
 * **Multi-language** – 19+ translations out of the box.
-* **1.21.4 / 1.21.5 ready** – and this fork is actively progressing towards **1.21.6**.
+* **Supported for the latest version of the game**
 
 ## Quick start
 
